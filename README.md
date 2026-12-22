@@ -23,31 +23,25 @@ Insert it on a track and leave notes per bar range. Audio passes through untouch
 
 ## インストール / Install
 
-[Releases](https://github.com/yrmz/track-memo/releases) のインストーラー（.pkg）を実行してください。
-プラグインは `/Library/Audio/Plug-Ins/Components` に入ります（管理者パスワードが必要です）。
-Logicを開き直し、Audio FX > Audio Units > yarimizu > Track Memo から挿入できます。
-
-インストーラーは未署名です。「開発元を確認できないため開けません」と出たら、
-右クリック→「開く」、またはシステム設定→プライバシーとセキュリティ→「このまま開く」で開けます。
-気になる場合はソースからビルドしてください（下記）。
-
-The installer is unsigned. If macOS blocks it, right-click → Open, or use
-System Settings → Privacy & Security → Open Anyway. Or build from source (below).
-
-## ソースからビルド / Build from source
-
+インストーラーは配布していません。ソースからビルドしてください。
 前提: Xcode、CMake、git
 
 ```bash
+git clone https://github.com/yrmz/track-memo.git
+cd track-memo
 cmake -B build -G "Unix Makefiles" -DCMAKE_BUILD_TYPE=Release
 cmake --build build -j8
 ```
 
 ビルド後、`Track Memo.component` が
 `~/Library/Audio/Plug-Ins/Components/` に自動コピーされます。
+Logicを開き直し、Audio FX > Audio Units > yarimizu > Track Memo から挿入できます。
 
-配布用パッケージ（Universal Binary + .pkg）は `scripts/package.sh`、
-手順の詳細は [DISTRIBUTION.md](DISTRIBUTION.md) を参照してください。
+No installer is provided; build from source with the commands above, then
+reopen Logic and insert it from Audio FX > Audio Units > yarimizu > Track Memo.
+
+配布用パッケージ（Universal Binary + 未署名 .pkg）を作りたい場合は
+`scripts/package.sh`、手順の詳細は [DISTRIBUTION.md](DISTRIBUTION.md) を参照してください。
 
 ## 既知の制約 / Limitations
 
