@@ -12,7 +12,7 @@ FetchContent_Declare(JUCE
 FetchContent_MakeAvailable(JUCE)
 
 juce_add_plugin(TrackMemo
-    COMPANY_NAME "yarimizu"
+    COMPANY_NAME "track-memo"
     PLUGIN_MANUFACTURER_CODE Yrmz
     PLUGIN_CODE Tmem
     FORMATS AU Standalone

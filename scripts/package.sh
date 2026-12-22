@@ -45,7 +45,7 @@ fi
 PKG="$DIST_DIR/TrackMemo-$VERSION.pkg"
 PKGBUILD_ARGS=(
     --root "$DIST_DIR/pkgroot"
-    --identifier "jp.yarimizu.trackmemo"
+    --identifier "trackmemo"
     --version "$VERSION"
     --install-location "/Library/Audio/Plug-Ins/Components"
 )

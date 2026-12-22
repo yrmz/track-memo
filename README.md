@@ -35,10 +35,10 @@ cmake --build build -j8
 
 ビルド後、`Track Memo.component` が
 `~/Library/Audio/Plug-Ins/Components/` に自動コピーされます。
-Logicを開き直し、Audio FX > Audio Units > yarimizu > Track Memo から挿入できます。
+Logicを開き直し、Audio FX > Audio Units > track-memo > Track Memo から挿入できます。
 
 No installer is provided; build from source with the commands above, then
-reopen Logic and insert it from Audio FX > Audio Units > yarimizu > Track Memo.
+reopen Logic and insert it from Audio FX > Audio Units > track-memo > Track Memo.
 
 配布用パッケージ（Universal Binary + 未署名 .pkg）を作りたい場合は
 `scripts/package.sh`、手順の詳細は [DISTRIBUTION.md](DISTRIBUTION.md) を参照してください。
