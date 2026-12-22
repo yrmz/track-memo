@@ -23,9 +23,16 @@ Insert it on a track and leave notes per bar range. Audio passes through untouch
 
 ## インストール / Install
 
-インストーラー（.pkg）を実行してください。
-プラグインは `/Library/Audio/Plug-Ins/Components` に入ります。
+[Releases](https://github.com/yrmz/track-memo/releases) のインストーラー（.pkg）を実行してください。
+プラグインは `/Library/Audio/Plug-Ins/Components` に入ります（管理者パスワードが必要です）。
 Logicを開き直し、Audio FX > Audio Units > yarimizu > Track Memo から挿入できます。
+
+インストーラーは未署名です。「開発元を確認できないため開けません」と出たら、
+右クリック→「開く」、またはシステム設定→プライバシーとセキュリティ→「このまま開く」で開けます。
+気になる場合はソースからビルドしてください（下記）。
+
+The installer is unsigned. If macOS blocks it, right-click → Open, or use
+System Settings → Privacy & Security → Open Anyway. Or build from source (below).
 
 ## ソースからビルド / Build from source
 
